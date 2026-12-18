@@ -7,12 +7,7 @@
 <!-- <p align="center">
   <img src="https://www.gitskins.com/api/section/stack?username=anandakrishnan74&theme=github-dark&mode=dark" alt="Top Languages" />
 </p> -->
-<p align="center">
-  <img src="https://www.gitskins.com/api/section/stats?username=anandakrishnan74&theme=github-dark&mode=dark" alt="AnandaKrishnan74's GitHub Trophies" />
-</p>
-<p align="center">
-  <img height="280em" src="https://www.gitskins.com/api/section/heatmap?username=anandakrishnan74&theme=github-dark&mode=dark" alt="anandakrishnan74's Activity Graph" />
-</p>
+
 
 ## 🛠️ Languages & Tools
 
