@@ -4,13 +4,6 @@
 
 ## 📌 About Me
 - 💡 <em><em>Cybersecurity enthusiast and aspiring security professional passionate about ethical hacking, web application penetration testing, vulnerability assessment, and exploring new security technologies.</em></em>
-
-## 📊 GitHub Stats & Trophies
-<p align="center">
-  <!-- <a href="https://www.gitskins.com/github-profile-readme-generator?utm_source=github_readme&amp;utm_medium=readme&amp;utm_campaign=header_image&amp;utm_content=anandakrishnan74"><img src="https://www.gitskins.com/api/section/stats?username=anandakrishnan74&theme=github-dark&mode=dark" alt="anandakrishnan74's GitHub Stats" width="49%" /></a> -->
-  <img src="https://streak-stats.demolab.com/?user=anandakrishnan74&theme=nightowl&hide_border=true&cache_seconds=86400" alt="anandakrishnan74's GitHub Streak"  />
-</p>
-
 <!-- <p align="center">
   <img src="https://www.gitskins.com/api/section/stack?username=anandakrishnan74&theme=github-dark&mode=dark" alt="Top Languages" />
 </p> -->
