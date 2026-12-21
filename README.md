@@ -140,7 +140,7 @@ A story-driven, seven-stage cybersecurity CTF lab built with **Python, Flask, an
 
 <div align="center">
   <a href="https://github.com/AnandaKrishnan74">
-    <img alt="AnandaKrishnan74's Contribution Graph" src="https://github-readme-activity-graph.vercel.app/graph?username=AnandaKrishnan74&theme=github-compact&bg_color=0d1117&color=58a6ff&line=1f6feb&point=58a6ff&hide_border=true&radius=4.5" width="98%" />
+    <img alt="AnandaKrishnan74's Contribution Graph" src="https://ghchart.rshah.org/1f6feb/AnandaKrishnan74" width="98%" />
   </a>
 </div>
 
