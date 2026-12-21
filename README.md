@@ -144,24 +144,13 @@ A story-driven, seven-stage cybersecurity CTF lab built with **Python, Flask, an
   </a>
 </div>
 
-### ✍️ Random Dev Quote
+### ✍️ Dev Quote
 <div align="center">
-  <img src="https://quotes-github-readme.vercel.app/api?type=horizontal&theme=dark" alt="Random dev quote" />
+  <br/>
+  <em><strong>"Hack the system, not the rules. Stay curious, stay secure."</strong></em>
+  <br/>
+  <sub>— Anonymous</sub>
 </div>
-
-<img src="https://user-images.githubusercontent.com/74038190/212284100-561aa473-3905-4a80-b561-0d28506553ee.gif" width="100%" alt="divider"/>
-
-## 🐍 Contribution Snake
-
-<div align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/AnandaKrishnan74/AnandaKrishnan74/output/github-snake-dark.svg" />
-    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/AnandaKrishnan74/AnandaKrishnan74/output/github-snake.svg" />
-    <img alt="github-snake" src="https://raw.githubusercontent.com/AnandaKrishnan74/AnandaKrishnan74/output/github-snake.svg" />
-  </picture>
-</div>
-
-<!-- To enable the snake: add the GitHub Action workflow (Platane/snk) in your AnandaKrishnan74/AnandaKrishnan74 repo -->
 
 <img src="https://user-images.githubusercontent.com/74038190/212284100-561aa473-3905-4a80-b561-0d28506553ee.gif" width="100%" alt="divider"/>
 
