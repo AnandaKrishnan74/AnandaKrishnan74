@@ -4,11 +4,83 @@
 
 ## 📌 About Me
 - 💡 <em><em>Cybersecurity enthusiast and aspiring security professional passionate about ethical hacking, web application penetration testing, vulnerability assessment, and exploring new security technologies.</em></em>
-<!-- <p align="center">
-  <img src="https://www.gitskins.com/api/section/stack?username=anandakrishnan74&theme=github-dark&mode=dark" alt="Top Languages" />
-</p> -->
 
+<div align="center">
+  <a href="https://git.io/typing-svg">
+    <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&size=22&duration=2500&pause=1000&color=00FF9C&center=true&vCenter=true&width=700&lines=Learning+Offensive+%26+Defensive+Security;Web+Pentesting+%7C+Vulnerability+Assessment;CTF+Builder+%7C+Blue+Team+Curious;Learn.+Break.+Secure.+Repeat." alt="Typing SVG" />
+  </a>
+</div>
 
+<img src="https://user-images.githubusercontent.com/74038190/212284100-561aa473-3905-4a80-b561-0d28506553ee.gif" width="100%" alt="divider"/>
+
+## <img src="https://raw.githubusercontent.com/Tarikul-Islam-Anik/Animated-Fluent-Emojis/master/Emojis/Objects/Locked%20with%20Key.png" alt="locked with key" width="28" /> whoami
+
+```zsh
+ananda@cyberlab:~$ fastfetch
+```
+
+<img align="right" src="https://user-images.githubusercontent.com/74038190/229223263-cf2e4b07-2615-4f87-9c38-e37600f8381a.gif" width="300" alt="3D coding gif"/>
+
+```text
+--------------------------------------------------------------
+ Username : Ananda Krishnan (AnandaKrishnan74)
+ Role     : Cybersecurity Enthusiast / Aspiring Security Pro
+ Location : Trivandrum, Kerala, India 🇮🇳
+ Focus    : Offensive Security 🔴  |  Defensive Security 🔵
+ Learning : Web Pentesting, VAPT, SIEM, Linux, Networking
+ Building : CTF Labs, Security Projects, Hands-on Skills
+ Interests: Ethical Hacking, Threat Detection, CTFs
+ Motto    : "Learn. Break. Secure. Repeat."
+--------------------------------------------------------------
+```
+
+<br clear="right"/>
+
+<img src="https://user-images.githubusercontent.com/74038190/212284100-561aa473-3905-4a80-b561-0d28506553ee.gif" width="100%" alt="divider"/>
+
+## <img src="https://raw.githubusercontent.com/Tarikul-Islam-Anik/Animated-Fluent-Emojis/master/Emojis/Objects/Magnifying%20Glass%20Tilted%20Left.png" alt="focus" width="28" /> Current Mission
+
+<table>
+  <tr>
+    <td align="center" width="25%">
+      <img src="https://raw.githubusercontent.com/Tarikul-Islam-Anik/Animated-Fluent-Emojis/master/Emojis/Objects/Crossed%20Swords.png" width="55" alt="offensive"/><br/>
+      <strong>Offensive</strong><br/>
+      <sub>Web pentesting, recon & vulnerability assessment</sub>
+    </td>
+    <td align="center" width="25%">
+      <img src="https://raw.githubusercontent.com/Tarikul-Islam-Anik/Animated-Fluent-Emojis/master/Emojis/Objects/Shield.png" width="55" alt="defensive"/><br/>
+      <strong>Defensive</strong><br/>
+      <sub>Wazuh SIEM, log analysis & hardening</sub>
+    </td>
+    <td align="center" width="25%">
+      <img src="https://raw.githubusercontent.com/Tarikul-Islam-Anik/Animated-Fluent-Emojis/master/Emojis/Travel%20and%20places/Rocket.png" width="55" alt="labs"/><br/>
+      <strong>CTFs & Labs</strong><br/>
+      <sub>Build and solve real hands-on challenges</sub>
+    </td>
+    <td align="center" width="25%">
+      <img src="https://raw.githubusercontent.com/Tarikul-Islam-Anik/Animated-Fluent-Emojis/master/Emojis/Objects/Desktop%20Computer.png" width="55" alt="systems"/><br/>
+      <strong>Systems</strong><br/>
+      <sub>Linux, Windows Server, AD & networking</sub>
+    </td>
+  </tr>
+</table>
+
+<img src="https://user-images.githubusercontent.com/74038190/212284100-561aa473-3905-4a80-b561-0d28506553ee.gif" width="100%" alt="divider"/>
+
+## <img src="https://raw.githubusercontent.com/Tarikul-Islam-Anik/Animated-Fluent-Emojis/master/Emojis/Travel%20and%20places/Fire.png" alt="fire" width="28" /> Featured Project
+
+<div align="center">
+  <a href="https://github.com/AnandaKrishnan74/Dyatlov-CTF-">
+    <img src="https://github-readme-stats.vercel.app/api/pin/?username=AnandaKrishnan74&repo=Dyatlov-CTF-&theme=github_dark&hide_border=true" alt="Dyatlov-CTF- repo card"/>
+  </a>
+</div>
+
+<br/>
+
+**[Dyatlov-CTF — The Silent Expedition](https://github.com/AnandaKrishnan74/Dyatlov-CTF-)**  
+A story-driven, seven-stage cybersecurity CTF lab built with **Python, Flask, and Linux** — featuring server-side flag validation, locked-stage progression, and downloadable challenge artifacts.
+
+<img src="https://user-images.githubusercontent.com/74038190/212284100-561aa473-3905-4a80-b561-0d28506553ee.gif" width="100%" alt="divider"/>
 
 ## 🛡️ Cybersecurity Tools
 
@@ -19,88 +91,114 @@
   <img src="https://nmap.org/images/nmap-logo-256x256.png" alt="Nmap" width="48" height="48"/>
   <img src="https://www.metasploit.com/includes/images/metasploit-r7-logo.svg" alt="Metasploit" width="48" height="48"/>
   <img src="https://www.vectorlogo.zone/logos/virustotal/virustotal-icon.svg" alt="VirusTotal" width="48" height="48"/>
-  <img src="https://wazuh.com/uploads/2022/05/wazuh_logo.png" alt="Wazuh" width="75" height="40"/>
+  <img src="https://wazuh.com/uploads/2022/05/wazuh_logo.png" alt="Wazuh" height="40"/>
   <img src="https://raw.githubusercontent.com/MobSF/Mobile-Security-Framework-MobSF/master/mobsf/static/img/logo.png" alt="MobSF" width="48" height="48"/>
-</p>
-
-<p align="center">
   <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/bash/bash-original.svg" alt="Bash" width="48" height="48"/>
 </p>
 
-## 💻 Operating Systems & Platforms
-
 <p align="center">
-  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/windows11/windows11-original.svg" alt="Windows" width="48" height="48"/>
-  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/linux/linux-original.svg" alt="Linux" width="48" height="48"/>
-  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/ubuntu/ubuntu-original.svg" alt="Ubuntu" width="48" height="48"/>
-  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/debian/debian-original.svg" alt="Debian" width="48" height="48"/>
+  <img src="https://img.shields.io/badge/Kali_Linux-557C94?style=flat-square&logo=kalilinux&logoColor=white" />
+  <img src="https://img.shields.io/badge/Nmap-00457C?style=flat-square&logoColor=white" />
+  <img src="https://img.shields.io/badge/Wireshark-1679A7?style=flat-square&logo=wireshark&logoColor=white" />
+  <img src="https://img.shields.io/badge/Metasploit-2596CD?style=flat-square&logo=metasploit&logoColor=white" />
+  <img src="https://img.shields.io/badge/Wazuh-3AABE6?style=flat-square&logo=wazuh&logoColor=white" />
+  <img src="https://img.shields.io/badge/Burp_Suite-FF6633?style=flat-square&logo=burpsuite&logoColor=white" />
+  <img src="https://img.shields.io/badge/VirusTotal-394EFF?style=flat-square&logo=virustotal&logoColor=white" />
 </p>
 
-<p align="center">
-  <strong>Windows Server | Active Directory | Ubuntu Server</strong>
-</p>
-
-## 💻 Programming Languages
+## ⚒️ Languages, Frameworks & Tools
 
 <p align="center">
-  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg" alt="Python" width="48" height="48"/>
-  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/java/java-original.svg" alt="Java" width="48" height="48"/>
+  <img src="https://skillicons.dev/icons?i=python,java,bash,html,css,js,react,nextjs,nodejs,express" />
+  <br/>
+  <img src="https://skillicons.dev/icons?i=linux,ubuntu,debian,windows,docker,git,vscode,mysql,postgres,mongodb" />
 </p>
 
-## 🌐 Frontend Development
-
-<p align="center">
-  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/react/react-original.svg" alt="React" width="48" height="48"/>
-  <img src="https://cdn.worldvectorlogo.com/logos/nextjs-2.svg" alt="Next.js" width="48" height="48"/>
-  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/html5/html5-original.svg" alt="HTML5" width="48" height="48"/>
-  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/css3/css3-original.svg" alt="CSS3" width="48" height="48"/>
-  <img src="https://www.vectorlogo.zone/logos/tailwindcss/tailwindcss-icon.svg" alt="Tailwind CSS" width="48" height="48"/>
-  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/bootstrap/bootstrap-plain.svg" alt="Bootstrap" width="48" height="48"/>
+<details>
+<summary><strong>Also familiar with</strong></summary>
+<br/>
+<p>
+  <img src="https://skillicons.dev/icons?i=aws,gcp,azure,kubernetes,jenkins,redis" alt="Also familiar with" />
 </p>
+<p><code>Windows Server</code> • <code>Active Directory</code> • <code>Ubuntu Server</code></p>
+</details>
 
-## ⚙️ Backend Development
+<img src="https://user-images.githubusercontent.com/74038190/212284100-561aa473-3905-4a80-b561-0d28506553ee.gif" width="100%" alt="divider"/>
 
-<p align="center">
-  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/nodejs/nodejs-original.svg" alt="Node.js" width="48" height="48"/>
-  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/express/express-original.svg" alt="Express.js" width="48" height="48"/>
-</p>
-
-## 🗄️ Databases
-
-<p align="center">
-  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mysql/mysql-original.svg" alt="MySQL" width="48" height="48"/>
-  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/postgresql/postgresql-original.svg" alt="PostgreSQL" width="48" height="48"/>
-  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mongodb/mongodb-original.svg" alt="MongoDB" width="48" height="48"/>
-  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/redis/redis-original.svg" alt="Redis" width="48" height="48"/>
-  <img src="https://www.vectorlogo.zone/logos/sqlite/sqlite-icon.svg" alt="SQLite" width="48" height="48"/>
-</p>
-
-## ☁️ DevOps & Cloud
-
-<p align="center">
-  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/docker/docker-original.svg" alt="Docker" width="48" height="48"/>
-  <img src="https://www.vectorlogo.zone/logos/kubernetes/kubernetes-icon.svg" alt="Kubernetes" width="48" height="48"/>
-  <img src="https://www.vectorlogo.zone/logos/amazon_aws/amazon_aws-icon.svg" alt="AWS" width="48" height="48"/>
-  <img src="https://www.vectorlogo.zone/logos/google_cloud/google_cloud-icon.svg" alt="Google Cloud" width="48" height="48"/>
-  <img src="https://www.vectorlogo.zone/logos/microsoft_azure/microsoft_azure-icon.svg" alt="Azure" width="48" height="48"/>
-  <img src="https://www.vectorlogo.zone/logos/jenkins/jenkins-icon.svg" alt="Jenkins" width="48" height="48"/>
-</p>
-
-## 🔧 Other Tools
-
-<p align="center">
-  <img src="https://www.vectorlogo.zone/logos/git-scm/git-scm-icon.svg" alt="Git" width="48" height="48"/>
-  <img src="https://www.vectorlogo.zone/logos/visualstudio_code/visualstudio_code-icon.svg" alt="VS Code" width="48" height="48"/>
-</p>
-
-
-## 🔗 Connect with Me
-<p align="center"><a href="https://www.linkedin.com/in/your-handle" target="_blank"><img src="https://raw.githubusercontent.com/gauravghongde/social-icons/9d939e1c5b7ea4a24ac39c3e4631970c0aa1b920/SVG/Color/LinkedIN.svg" alt="LinkedIN" width="40" height="40" style="margin: 0 8px;"/></a> <a href="https://mail.google.com/mail/?view=cm&amp;fs=1&amp;to=jyotirmaybiswas.workspace@gmail.com&amp;su=Connecting%20with%20AnandaKrishnan74" target="_blank"><img src="https://raw.githubusercontent.com/gauravghongde/social-icons/9d939e1c5b7ea4a24ac39c3e4631970c0aa1b920/SVG/Color/Gmail.svg" alt="Gmail" width="40" height="40" style="margin: 0 8px;"/></a></p>
+## 📉 GitHub Stats
 
 <div align="center">
-  <!---->
+  <img src="https://github-readme-stats.vercel.app/api?username=AnandaKrishnan74&show_icons=true&theme=github_dark&hide_border=true&rank_icon=github" height="165" alt="GitHub stats" />
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=AnandaKrishnan74&layout=compact&theme=github_dark&hide_border=true" height="165" alt="Top languages" />
 </div>
 
-<p align="center"><sub>AnandaKrishnan74</sub></p>
+<div align="center">
+  <img src="https://streak-stats.demolab.com?user=AnandaKrishnan74&theme=github-dark-blue&hide_border=true" height="165" alt="GitHub streak" />
+</div>
 
-<p align="center"><sub>AnandaKrishnan74 · <a href="https://www.gitskins.com/readme-generator?template=community-data-science-5h56">Data Science</a> template by <a href="https://www.gitskins.com/creators/Jyotirmay-ai">@Jyotirmay-ai</a> · generated with <a href="https://www.gitskins.com/github-profile-readme-generator?utm_source=github_readme&amp;utm_medium=readme&amp;utm_campaign=footer&amp;utm_content=anandakrishnan74">GitSkins</a></sub></p>
+<br/>
+
+<div align="center">
+  <a href="https://github.com/AnandaKrishnan74">
+    <img alt="AnandaKrishnan74's Contribution Graph" src="https://github-readme-activity-graph.vercel.app/graph?username=AnandaKrishnan74&theme=github-compact&bg_color=0d1117&color=58a6ff&line=1f6feb&point=58a6ff&hide_border=true&radius=4.5" width="98%" />
+  </a>
+</div>
+
+### ✍️ Random Dev Quote
+<div align="center">
+  <img src="https://quotes-github-readme.vercel.app/api?type=horizontal&theme=dark" alt="Random dev quote" />
+</div>
+
+<img src="https://user-images.githubusercontent.com/74038190/212284100-561aa473-3905-4a80-b561-0d28506553ee.gif" width="100%" alt="divider"/>
+
+## 🐍 Contribution Snake
+
+<div align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/AnandaKrishnan74/AnandaKrishnan74/output/github-snake-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/AnandaKrishnan74/AnandaKrishnan74/output/github-snake.svg" />
+    <img alt="github-snake" src="https://raw.githubusercontent.com/AnandaKrishnan74/AnandaKrishnan74/output/github-snake.svg" />
+  </picture>
+</div>
+
+<!-- To enable the snake: add the GitHub Action workflow (Platane/snk) in your AnandaKrishnan74/AnandaKrishnan74 repo -->
+
+<img src="https://user-images.githubusercontent.com/74038190/212284100-561aa473-3905-4a80-b561-0d28506553ee.gif" width="100%" alt="divider"/>
+
+## 🔗 Connect with Me
+
+<p align="center">
+  <a href="https://www.linkedin.com/in/ananda-krishnan-potti-r-6984853b6" target="_blank">
+    <img src="https://img.shields.io/badge/LinkedIn-Ananda_Krishnan-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/>
+  </a>
+  <a href="mailto:ranandakrishnanpotti29@gmail.com">
+    <img src="https://img.shields.io/badge/Gmail-ranandakrishnanpotti29%40gmail.com-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Gmail"/>
+  </a>
+  <a href="https://github.com/AnandaKrishnan74" target="_blank">
+    <img src="https://img.shields.io/badge/GitHub-AnandaKrishnan74-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"/>
+  </a>
+</p>
+
+<div align="center">
+  <img src="https://raw.githubusercontent.com/Tarikul-Islam-Anik/Animated-Fluent-Emojis/master/Emojis/Objects/Inbox%20Tray.png" width="26" alt="inbox"/> 
+  <strong>Tap the Gmail badge to contact me directly.</strong>
+</div>
+
+<img src="https://user-images.githubusercontent.com/74038190/212284100-561aa473-3905-4a80-b561-0d28506553ee.gif" width="100%" alt="divider"/>
+
+<h2 align="center">Thank you for visiting! <img src="https://raw.githubusercontent.com/Tarikul-Islam-Anik/Animated-Fluent-Emojis/master/Emojis/Smilies/Saluting%20Face.png" width="30" alt="salute"/></h2>
+
+<div align="center">
+  <img src="https://user-images.githubusercontent.com/74038190/212750147-854a394f-fee9-4080-9770-78a4b7ece53f.gif" width="420" alt="cyber gif"/>
+</div>
+
+<div align="center">
+  <h3>View Counter</h3>
+  <img src="https://komarev.com/ghpvc/?username=AnandaKrishnan74&style=for-the-badge&color=0e75b6&label=PROFILE+VIEWS" alt="Profile views"/>
+</div>
+
+<br/>
+
+<div align="center">
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f2027,50:203a43,100:2c5364&height=100&section=footer" width="100%" alt="footer"/>
+</div>
