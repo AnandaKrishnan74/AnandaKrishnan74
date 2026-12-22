@@ -1,4 +1,4 @@
-<h1 align="center">Hey <img src="https://raw.githubusercontent.com/SP-XD/SP-XD/refs/heads/main/images/Developer.gif" height="30px" width="30px"> I'm AnandaKrishnan74</h1>
+<h1 align="center">Hey <img src="https://raw.githubusercontent.com/SP-XD/SP-XD/refs/heads/main/images/Developer.gif" height="30px" width="30px"> I'm Ananda Krishnan</h1>
 
 <img src="https://i.pinimg.com/originals/42/b4/22/42b4229a9ec3145edaa895b2415dd720.gif" alt="Banner" width="100%" />
 
@@ -16,15 +16,15 @@
 ## <img src="https://raw.githubusercontent.com/Tarikul-Islam-Anik/Animated-Fluent-Emojis/master/Emojis/Objects/Locked%20with%20Key.png" alt="locked with key" width="28" /> whoami
 
 ```zsh
-ananda@cyberlab:~$ fastfetch
+root@cyberpink:~$ fastfetch
 ```
 
 <img align="right" src="https://user-images.githubusercontent.com/74038190/229223263-cf2e4b07-2615-4f87-9c38-e37600f8381a.gif" width="300" alt="3D coding gif"/>
 
 ```text
 --------------------------------------------------------------
- Username : Ananda Krishnan (AnandaKrishnan74)
- Role     : Cybersecurity Enthusiast / Aspiring Security Pro
+ Username : AnandaKrishnan74
+ Role     : Cybersecurity Enthusiast / Aspiring Security Professional
  Location : Trivandrum, Kerala, India 🇮🇳
  Focus    : Offensive Security 🔴  |  Defensive Security 🔵
  Learning : Web Pentesting, VAPT, SIEM, Linux, Networking
@@ -80,10 +80,10 @@ ananda@cyberlab:~$ fastfetch
 
 <br/>
 
-**[Threat-Engine](https://github.com/AnandaKrishnan74/Threat-Engine)**  
+**⚒️[Threat-Engine](https://github.com/AnandaKrishnan74/Threat-Engine)**  
 A Python-based threat detection engine that collects and normalizes security logs, enriches events with local threat intel, detects suspicious behavior using YAML rules and time windows, and generates actionable alerts with evidence. Supports CLI/API use, real-time log watching, and SQLite storage.
 
-**[Dyatlov-CTF — The Silent Expedition](https://github.com/AnandaKrishnan74/Dyatlov-CTF-)**  
+**⚒️[Dyatlov-CTF — The Silent Expedition](https://github.com/AnandaKrishnan74/Dyatlov-CTF-)**  
 A story-driven, seven-stage cybersecurity CTF lab built with **Python, Flask, and Linux** — featuring server-side flag validation, locked-stage progression, and downloadable challenge artifacts.
 
 <img src="https://user-images.githubusercontent.com/74038190/212284100-561aa473-3905-4a80-b561-0d28506553ee.gif" width="100%" alt="divider"/>
