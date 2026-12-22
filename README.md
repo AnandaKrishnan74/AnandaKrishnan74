@@ -7,7 +7,7 @@
 
 <div align="center">
   <a href="https://git.io/typing-svg">
-    <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&size=22&duration=2500&pause=1000&color=00FF9C&center=true&vCenter=true&width=700&lines=Learning+Offensive+%26+Defensive+Security;Web+Pentesting+%7C+Vulnerability+Assessment;CTF+Builder+%7C+Blue+Team+Curious;Learn.+Break.+Secure.+Repeat." alt="Typing SVG" />
+    <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&size=22&duration=2500&pause=1000&color=00FF9C&center=true&vCenter=true&width=700&lines=Learning+Offensive+%26+Defensive+Security;Web+Pentesting+%7C+Vulnerability+Assessment;Building+Threat+Detection+Tools+%F0%9F%9B%A1%EF%B8%8F;CTF+Builder+%7C+Blue+Team+Curious;Learn.+Break.+Secure.+Repeat." alt="Typing SVG" />
   </a>
 </div>
 
@@ -28,8 +28,8 @@ ananda@cyberlab:~$ fastfetch
  Location : Trivandrum, Kerala, India 🇮🇳
  Focus    : Offensive Security 🔴  |  Defensive Security 🔵
  Learning : Web Pentesting, VAPT, SIEM, Linux, Networking
- Building : CTF Labs, Security Projects, Hands-on Skills
- Interests: Ethical Hacking, Threat Detection, CTFs
+ Building : Threat Detection Tools, CTF Labs, Security Projects
+ Interests: Ethical Hacking, Threat Detection, Blue Team, CTFs
  Motto    : "Learn. Break. Secure. Repeat."
 --------------------------------------------------------------
 ```
@@ -67,15 +67,21 @@ ananda@cyberlab:~$ fastfetch
 
 <img src="https://user-images.githubusercontent.com/74038190/212284100-561aa473-3905-4a80-b561-0d28506553ee.gif" width="100%" alt="divider"/>
 
-## <img src="https://raw.githubusercontent.com/Tarikul-Islam-Anik/Animated-Fluent-Emojis/master/Emojis/Travel%20and%20places/Fire.png" alt="fire" width="28" /> Featured Project
+## <img src="https://raw.githubusercontent.com/Tarikul-Islam-Anik/Animated-Fluent-Emojis/master/Emojis/Travel%20and%20places/Fire.png" alt="fire" width="28" /> Featured Projects
 
 <div align="center">
+  <a href="https://github.com/AnandaKrishnan74/Threat-Engine">
+    <img src="https://github-readme-stats.vercel.app/api/pin/?username=AnandaKrishnan74&repo=Threat-Engine&theme=github_dark&hide_border=true" alt="Threat-Engine repo card"/>
+  </a>
   <a href="https://github.com/AnandaKrishnan74/Dyatlov-CTF-">
     <img src="https://github-readme-stats.vercel.app/api/pin/?username=AnandaKrishnan74&repo=Dyatlov-CTF-&theme=github_dark&hide_border=true" alt="Dyatlov-CTF- repo card"/>
   </a>
 </div>
 
 <br/>
+
+**[Threat-Engine](https://github.com/AnandaKrishnan74/Threat-Engine)**  
+A Python-based threat detection engine that collects and normalizes security logs, enriches events with local threat intel, detects suspicious behavior using YAML rules and time windows, and generates actionable alerts with evidence. Supports CLI/API use, real-time log watching, and SQLite storage.
 
 **[Dyatlov-CTF — The Silent Expedition](https://github.com/AnandaKrishnan74/Dyatlov-CTF-)**  
 A story-driven, seven-stage cybersecurity CTF lab built with **Python, Flask, and Linux** — featuring server-side flag validation, locked-stage progression, and downloadable challenge artifacts.
